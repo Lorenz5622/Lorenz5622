@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Maximum Number of Items From Sale II : https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/
+Process Restricted Friend Requests : https://leetcode.com/problems/process-restricted-friend-requests/
 <!-- LEETCODE_DAILY_END -->
