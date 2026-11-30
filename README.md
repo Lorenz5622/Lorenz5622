@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Process Restricted Friend Requests : https://leetcode.com/problems/process-restricted-friend-requests/
+Apply Discount Every n Orders : https://leetcode.com/problems/apply-discount-every-n-orders/
 <!-- LEETCODE_DAILY_END -->
