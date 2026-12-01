@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Apply Discount Every n Orders : https://leetcode.com/problems/apply-discount-every-n-orders/
+Ugly Number III : https://leetcode.com/problems/ugly-number-iii/
 <!-- LEETCODE_DAILY_END -->
