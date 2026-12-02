@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Ugly Number III : https://leetcode.com/problems/ugly-number-iii/
+Smallest String With Swaps : https://leetcode.com/problems/smallest-string-with-swaps/
 <!-- LEETCODE_DAILY_END -->
