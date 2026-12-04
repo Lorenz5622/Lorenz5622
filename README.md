@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Smallest String With Swaps : https://leetcode.com/problems/smallest-string-with-swaps/
+First Matching Character From Both Ends : https://leetcode.com/problems/first-matching-character-from-both-ends/
 <!-- LEETCODE_DAILY_END -->
