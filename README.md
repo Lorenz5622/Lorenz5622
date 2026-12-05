@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-First Matching Character From Both Ends : https://leetcode.com/problems/first-matching-character-from-both-ends/
+Resulting String After Adjacent Removals : https://leetcode.com/problems/resulting-string-after-adjacent-removals/
 <!-- LEETCODE_DAILY_END -->
