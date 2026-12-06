@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Resulting String After Adjacent Removals : https://leetcode.com/problems/resulting-string-after-adjacent-removals/
+Valid Arrangement of Pairs : https://leetcode.com/problems/valid-arrangement-of-pairs/
 <!-- LEETCODE_DAILY_END -->
