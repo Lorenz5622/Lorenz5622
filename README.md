@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Valid Arrangement of Pairs : https://leetcode.com/problems/valid-arrangement-of-pairs/
+Minimum Number of Food Buckets to Feed the Hamsters : https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/
 <!-- LEETCODE_DAILY_END -->
