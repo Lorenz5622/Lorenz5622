@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Minimum Number of Food Buckets to Feed the Hamsters : https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/
+Minimum Average Difference : https://leetcode.com/problems/minimum-average-difference/
 <!-- LEETCODE_DAILY_END -->
