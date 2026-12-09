@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Minimum Average Difference : https://leetcode.com/problems/minimum-average-difference/
+Match Substring After Replacement : https://leetcode.com/problems/match-substring-after-replacement/
 <!-- LEETCODE_DAILY_END -->
