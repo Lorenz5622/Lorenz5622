@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Match Substring After Replacement : https://leetcode.com/problems/match-substring-after-replacement/
+Replace Elements in an Array : https://leetcode.com/problems/replace-elements-in-an-array/
 <!-- LEETCODE_DAILY_END -->
