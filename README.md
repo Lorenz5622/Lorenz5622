@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Replace Elements in an Array : https://leetcode.com/problems/replace-elements-in-an-array/
+Subsequence After One Replacement : https://leetcode.com/problems/subsequence-after-one-replacement/
 <!-- LEETCODE_DAILY_END -->
