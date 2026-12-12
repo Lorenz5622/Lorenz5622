@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Subsequence After One Replacement : https://leetcode.com/problems/subsequence-after-one-replacement/
+Maximum Product of Three Elements After One Replacement : https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
 <!-- LEETCODE_DAILY_END -->
