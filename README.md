@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Maximum Product of Three Elements After One Replacement : https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
+Replace All Digits with Characters : https://leetcode.com/problems/replace-all-digits-with-characters/
 <!-- LEETCODE_DAILY_END -->
