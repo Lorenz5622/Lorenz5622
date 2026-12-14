@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Replace All Digits with Characters : https://leetcode.com/problems/replace-all-digits-with-characters/
+Count Fertile Pyramids in a Land : https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
 <!-- LEETCODE_DAILY_END -->
