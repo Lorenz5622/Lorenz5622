@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Count Fertile Pyramids in a Land : https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
+Find All Groups of Farmland : https://leetcode.com/problems/find-all-groups-of-farmland/
 <!-- LEETCODE_DAILY_END -->
