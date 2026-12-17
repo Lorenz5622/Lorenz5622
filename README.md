@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Longest Non-Decreasing Subarray After Replacing at Most One Element : https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
+Longest Arithmetic Sequence After Changing At Most One Element : https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/
 <!-- LEETCODE_DAILY_END -->
