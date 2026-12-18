@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Longest Arithmetic Sequence After Changing At Most One Element : https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/
+Minimum Cost to Divide Array Into Subarrays : https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/
 <!-- LEETCODE_DAILY_END -->
