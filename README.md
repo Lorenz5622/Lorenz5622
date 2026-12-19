@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Minimum Cost to Divide Array Into Subarrays : https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/
+Check If String Is a Prefix of Array : https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/
 <!-- LEETCODE_DAILY_END -->
