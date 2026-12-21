@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Sum of Subarray Ranges : https://leetcode.com/problems/sum-of-subarray-ranges/
+Check if an Original String Exists Given Two Encoded Strings : https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
 <!-- LEETCODE_DAILY_END -->
