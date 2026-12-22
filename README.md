@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Check if an Original String Exists Given Two Encoded Strings : https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
+Minimum Deletions for At Most K Distinct Characters : https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/
 <!-- LEETCODE_DAILY_END -->
