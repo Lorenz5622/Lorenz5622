@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Minimum Deletions for At Most K Distinct Characters : https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/
+Total Appeal of A String : https://leetcode.com/problems/total-appeal-of-a-string/
 <!-- LEETCODE_DAILY_END -->
