@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Total Appeal of A String : https://leetcode.com/problems/total-appeal-of-a-string/
+Bulb Switcher : https://leetcode.com/problems/bulb-switcher/
 <!-- LEETCODE_DAILY_END -->
