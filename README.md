@@ -30,5 +30,5 @@
 
 <!-- LEETCODE_DAILY_START -->
 📖 **Today's Question:**  
-Bulb Switcher : https://leetcode.com/problems/bulb-switcher/
+Bulb Switcher II : https://leetcode.com/problems/bulb-switcher-ii/
 <!-- LEETCODE_DAILY_END -->
